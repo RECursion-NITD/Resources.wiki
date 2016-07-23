@@ -80,7 +80,7 @@ from table_name;`
 * `select * from tmp where c5 like "%av";`
 * `select * from tmp where c5 like "Gau_av";`
 * `select * from tmp where c5 regexp "^[GHT].*[^asd]$|a{5}bcd+";`
-//(Starting with either G/H/T followed by any characters and ending with anything apart
+    //(Starting with either G/H/T followed by any characters and ending with anything apart
 from a/s/d) or (aaaaabc followed by 1 or more b)
 * `select a.tutorial_id, a.tutorial_author, b.tutorial_count
 from tutorials_tbl a, tcount_tbl b
