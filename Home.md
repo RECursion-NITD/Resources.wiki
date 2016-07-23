@@ -1,5 +1,6 @@
 These are almost unreadable as of now. Will give proper headers and formatting soon.
 
+* [ElasticSearch-(Basics)](https://github.com/RECursion-NITD/Resources/wiki/ElasticSearch-(Basics))
 * [MongoDB-(Basics)](https://github.com/RECursion-NITD/Resources/wiki/MongoDB-(Basics))
 * [MySQL (Basics)](https://github.com/RECursion-NITD/Resources/wiki/MySQL-(Basics))
 * [Redis (Basics)](https://github.com/RECursion-NITD/Resources/wiki/Redis-(Basics))
