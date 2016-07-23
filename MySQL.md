@@ -70,8 +70,7 @@ set c3 = now();`
 from table_name;`
 * `select mid(c6, 1, 3)
 from table_name;`
-or
-select substring(c6, 1, 3) from table_name;`
+* `select substring(c6, 1, 3) from table_name;`
 * `select *
 from table_name
 where c5 is not null;`
