@@ -1,4 +1,4 @@
-#ElasticSearch
+#ElasticSearch (Basics)
 
 * ElasticSearch is a highly scalable open source search engine with a REST API.
 * Elasticsearch is a document oriented database. The entire object graph you want to search needs to be indexed, so before indexing your documents, they must be denormalized. Denormalization increases retrieval performance (since no query joining is necessary), uses more space (because things must be stored several times), but makes keeping things consistent and up-to-date more difficult (as any change must be applied to all instances). They're excellent for write-once-read-many-workloads, however.
