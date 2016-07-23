@@ -1,1 +1,1 @@
-[MySQl (Basics)](https://github.com/RECursion-NITD/Resources/wiki/MySQL-(Basics))
+[MySQL (Basics)](https://github.com/RECursion-NITD/Resources/wiki/MySQL-(Basics))
