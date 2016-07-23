@@ -1,1 +1,1 @@
-Welcome to the Resources wiki!
+[MySQl (Basics)](https://github.com/RECursion-NITD/Resources/wiki/MySQL-(Basics))
