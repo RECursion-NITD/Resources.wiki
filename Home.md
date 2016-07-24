@@ -1,4 +1,6 @@
-These are almost unreadable as of now. Will give proper headers and formatting soon.
+Head to [this page](https://github.com/RECursion-NITD/Resources) for a repository for codes, ICPC handbooks and other resources.
+
+This wiki is for our in-house tutorials. These are almost unreadable as of now. Will give proper headers and formatting soon.
 
 * [ElasticSearch-(Basics)](https://github.com/RECursion-NITD/Resources/wiki/ElasticSearch-(Basics))
 * [MongoDB-(Basics)](https://github.com/RECursion-NITD/Resources/wiki/MongoDB-(Basics))
