@@ -1,4 +1,4 @@
-Head to [this page](https://github.com/RECursion-NITD/Resources) for a repository for codes, ICPC handbooks and other resources.
+Head to [this page](https://github.com/RECursion-NITD/Resources) for a repository of codes, ICPC handbooks and other resources.
 
 This wiki is for our in-house tutorials. These are almost unreadable as of now. Will give proper headers and formatting soon.
 
