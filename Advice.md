@@ -5,5 +5,5 @@
 * [How to get an internship? by Gaurav Chandak](http://qr.ae/1dBQwv)
 * [How to get an academic internship? by Piyush Agarwal](https://goo.gl/3xpe9Q)
 * [What should a first year CSE student do in the 40 days holiday before starting of 2nd year?] (http://bit.ly/2euKDjh)
-* [What are the necessary things to do in 4 years of B.Tech in CSE course?] (https://goo.gl/FFHS3V)
 * [What should a second year CSE student do in the 40 days holiday before starting of 3rd year?] (https://goo.gl/d2r5jq)
+* [What are the necessary things to do in 4 years of B.Tech in CSE course?] (https://goo.gl/FFHS3V)
