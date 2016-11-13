@@ -1,3 +1,5 @@
+Head to [this page](https://github.com/RECursion-NITD/Resources/wiki/RECursion) for most of the things you may be looking for. Bookmark, if required.
+
 Head to [this page](https://github.com/RECursion-NITD/Resources) for a repository of codes, ICPC handbooks and other resources.
 
 Head to [this page](https://github.com/RECursion-NITD/Interview-Questions/wiki) for interview questions.
