@@ -18,4 +18,4 @@
 * [An awesome list for competitive programming-Codeforces](http://codeforces.com/blog/entry/23054)
 * [Implementation of various algorithms and Stanford notebook](https://github.com/jaehyunp/stanfordacm)
 
-If anyone wants to add any kind of helpful resource feel free to add in [comments](https://www.facebook.com/groups/recursion.nit/)
+If anyone wants to add any kind of helpful resource feel free to add in [comments](https://www.facebook.com/groups/recursion.nit/permalink/1283130455042351)
