@@ -1,0 +1,21 @@
+# RECursion pinned post
+
+* [Getting Started](https://github.com/RECursion-NITD/Resources/wiki/Getting-Started)
+* [Tutorials](https://github.com/RECursion-NITD/Resources/wiki/Learning-Resources)
+* [Topicwise Questions](https://github.com/RECursion-NITD/Resources/wiki/Topicwise-Questions)
+* [Data Structures book (Must have)](http://goo.gl/J0LXgr)
+* [Advice](https://github.com/RECursion-NITD/Resources/wiki/Advice)
+* [Blogs by NITD students](https://github.com/RECursion-NITD/Resources/wiki/Blogs-by-NITD-students)
+* [RECursion Contests](https://github.com/RECursion-NITD/Resources/wiki/RECursion-Contests)
+* [Slides of classes held till now](http://goo.gl/XPj50I)
+* [Class Lectures-Github](https://github.com/RECursion-NITD/ClassLectures)
+* [Codeblocks](http://www.codeblocks.org/downloads/26)
+* [DevCpp](https://sourceforge.net/projects/orwelldevcpp)
+* [DS visualizations-USFCA](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html)
+* [DS visualizations-VisuAlgo](http://visualgo.net)
+* [Please fill this form to share your interview experience](http://goo.gl/forms/uYycT2tokG0RYVzV2)
+* [The experiences contributed by NIT Durgapur students and alumni](https://github.com/RECursion-NITD/Interview-Questions/wiki)
+* [An awesome list for competitive programming-Codeforces](http://codeforces.com/blog/entry/23054)
+* [Implementation of various algorithms and Stanford notebook](https://github.com/jaehyunp/stanfordacm)
+
+If anyone wants to add any kind of helpful resource feel free to add in [comments](https://www.facebook.com/groups/recursion.nit/)
