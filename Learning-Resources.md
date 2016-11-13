@@ -36,6 +36,6 @@
     * [LeetCode](https://leetcode.com)​
 
 Please add all the good courses/learning resources that you know of to this list. May or may not be related to algorithms.
-Comment with Topic name and URL on [this post](https://www.facebook.com/groups/recursion.nit/). We'll add it to this page.
+Comment with Topic name and URL on [this post](https://www.facebook.com/groups/recursion.nit/permalink/1283130455042351). We'll add it to this page.
 
 Doing paid courses/workshops is one of the stupidest thing to do given the availability of free resources on internet.
