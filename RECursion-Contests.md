@@ -48,3 +48,5 @@
 * [Bulbasaur On Trip](https://www.codechef.com/problems/SMP164)
 * [PokeBlocks](https://www.codechef.com/problems/SMP165)
 * [Poke Association](https://www.codechef.com/problems/SMP166)
+
+[Editorials](https://discuss.codechef.com/questions/87146/simplex-editorial)
