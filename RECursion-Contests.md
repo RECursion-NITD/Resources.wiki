@@ -1,0 +1,50 @@
+# Questions of Contests held by RECursion:
+
+## SIMPLEX 2014
+
+* [Simplex](http://www.codechef.com/problems/SIMSIM)
+* [Brick Up](http://www.codechef.com/problems/SIMBUP)
+* [Kryptic](http://www.codechef.com/problems/SIMKRY)
+* [Terrorist Takedown](http://www.codechef.com/problems/SIMTT)
+* [Matrix](http://www.codechef.com/problems/SIMMAT)
+* [Clash of the Titans](http://www.codechef.com/problems/SIMCOT)
+
+## RECURSION CHALLENGE-I
+
+* [Message Typing](http://www.codechef.com/problems/RECMSG)
+* [Placements](http://www.codechef.com/problems/RECPLA)
+* [Representative Selection](http://www.codechef.com/problems/RECREP)
+* [Cricket Tournament](http://www.codechef.com/problems/RECCKT)
+* [Boxing Match](http://www.codechef.com/problems/RECBOX)
+
+## SIMPLEX 2015
+
+* [Gandhi](https://www.codechef.com/problems/SLX04)
+* [Cruel King](https://www.codechef.com/problems/SLX02)
+* [Annual Fair](https://www.codechef.com/problems/SLX01)
+* [Decrypt](https://www.codechef.com/problems/SLX03)
+* [Alibaba](https://www.codechef.com/problems/SLX05)
+
+## RECURSION CHALLENGE-II
+
+* [Decode](https://www.codechef.com/problems/RECIIDCD)
+* [Stack of Books](https://www.codechef.com/problems/RECIIBKS)
+* [Chemistry Assignments](https://www.codechef.com/problems/RECIICHA)
+* [The Story of Two Robbers](https://www.codechef.com/problems/ROBBERY)
+* [Alien and Race Track](https://www.codechef.com/problems/RECIITRK)
+
+## RECURSION JUNIOR CHALLENGE-I
+
+* [Banda and Ra1](https://www.codechef.com/problems/SANEH01)
+* [Fan and Electrician](https://www.codechef.com/problems/ANLAG01)
+* [Merit in NITDGP](https://www.codechef.com/problems/MERNITD)
+* [Banda with Chitti](https://www.codechef.com/problems/SANEH02)
+
+## SIMPLEX 2016
+
+* [PokeEggs](https://www.codechef.com/problems/SMP161)
+* [Evolution Number](https://www.codechef.com/problems/SMP162)
+* [Snorlax and Puzzle](https://www.codechef.com/problems/SMP163)
+* [Bulbasaur On Trip](https://www.codechef.com/problems/SMP164)
+* [PokeBlocks](https://www.codechef.com/problems/SMP165)
+* [Poke Association](https://www.codechef.com/problems/SMP166)
