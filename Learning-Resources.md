@@ -31,7 +31,7 @@
 * Interview preparation:
     * [InterviewBit](https://interviewbit.com)​ (THE ULTIMATE INTERVIEW PREP RESOURCE)
     * [GeeksforGeeks​](https://geeksforgeeks.org)
-    * [CareerCup]​(https://www.careercup.com)
+    * [Careercup](https://www.careercup.com)
     * [DS by Narasimha Karumanchi​](http://www.amazon.in/Data-Structures-Algorithms-Made-Easy/dp/0615459811)
     * [LeetCode](https://leetcode.com)​
 
