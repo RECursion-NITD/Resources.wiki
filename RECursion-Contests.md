@@ -40,6 +40,14 @@
 * [Merit in NITDGP](https://www.codechef.com/problems/MERNITD)
 * [Banda with Chitti](https://www.codechef.com/problems/SANEH02)
 
+## RECode 1.0 ( October challenge)
+
+* [Kind Set] (https://www.codechef.com/REC1602/problems/KSQ)
+* [Chef and Benches] (https://www.codechef.com/REC1602/problems/CABQ)
+* [Gaming Master] (https://www.codechef.com/REC1602/problems/GMQ)
+* [Shop Smartly] (https://www.codechef.com/REC1602/problems/SSQ)
+* [Motu and Patlu] (https://www.codechef.com/REC1602/problems/MAPQ)
+
 ## SIMPLEX 2016
 
 * [PokeEggs](https://www.codechef.com/problems/SMP161)
