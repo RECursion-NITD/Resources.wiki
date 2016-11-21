@@ -7,3 +7,4 @@
 * [What should a first year CSE student do in the 40 days holiday before starting of 2nd year?] (http://bit.ly/2euKDjh)
 * [What should a second year CSE student do in the 40 days holiday before starting of 3rd year?] (https://goo.gl/d2r5jq)
 * [What are the necessary things to do in 4 years of B.Tech in CSE course?] (https://goo.gl/FFHS3V)
+* [End to End Guide on Landing a Job in Tech Industry] (http://www.mohsinali.net/guide.html)
