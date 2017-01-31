@@ -58,3 +58,12 @@
 * [Poke Association](https://www.codechef.com/problems/SMP166)
 
 [Editorials](https://discuss.codechef.com/questions/87146/simplex-editorial)
+
+## RECode 1.1 (January)
+
+* [King Joffrey in danger](https://www.codechef.com/problems/KJID)
+* [Cersei and the Sept](https://www.codechef.com/problems/CERLAN)
+* [Can you help Sam](https://www.codechef.com/problems/SAMKNI) 
+* [Arya Stark and puzzle](https://www.codechef.com/problems/ARSPUZ)
+* [King in the North](https://www.codechef.com/problems/GJNOS)
+* [King Robert and Queries](https://www.codechef.com/problems/ROBQUERY)
