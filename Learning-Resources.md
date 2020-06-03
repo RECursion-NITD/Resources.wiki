@@ -29,7 +29,8 @@
     * [TutorialsPoint](https://tutorialspoint.com) (Very good)
 
 * Interview preparation:
-    * [InterviewBit](https://interviewbit.com)​ (THE ULTIMATE INTERVIEW PREP RESOURCE)
+    * [workat.tech](https://workat.tech)
+    * [InterviewBit](https://interviewbit.com)​
     * [GeeksforGeeks​](https://geeksforgeeks.org)
     * [Careercup](https://www.careercup.com)
     * [DS by Narasimha Karumanchi​](http://www.amazon.in/Data-Structures-Algorithms-Made-Easy/dp/0615459811)
@@ -37,5 +38,3 @@
 
 Please add all the good courses/learning resources that you know of to this list. May or may not be related to algorithms.
 Comment with Topic name and URL on [this post](https://www.facebook.com/groups/recursion.nit/permalink/1283130455042351). We'll add it to this page.
-
-Doing paid courses/workshops is one of the stupidest thing to do given the availability of free resources on internet.
